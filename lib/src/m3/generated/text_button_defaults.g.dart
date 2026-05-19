@@ -128,3 +128,11 @@ class _TextButtonDefaultsM3 extends ButtonStyle {
       Theme.of(context).splashFactory;
 }
 // dart format on
+
+augment class TextButton {
+  augment ButtonStyle themeDefaults(BuildContext context) {
+    final ThemeData theme = Theme.of(context);
+    if (theme.useMaterial3) return _TextButtonDefaultsM3(context);
+    return themeDefaults(context);
+  }
+}

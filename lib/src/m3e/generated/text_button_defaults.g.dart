@@ -123,4 +123,9 @@ class _TextButtonDefaultsM3E extends ButtonStyle {
   InteractiveInkFeatureFactory? get splashFactory =>
       Theme.of(context).splashFactory;
 }
+
+augment class TextButton {
+  augment ButtonStyle themeDefaults(BuildContext context) =>
+      _TextButtonDefaultsM3E(context);
+}
 // dart format on

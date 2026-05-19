@@ -396,14 +396,11 @@ class TextButton extends ButtonStyleButton {
     return buttonStyle;
   }
 
-  /// Override this to provide version-specific defaults.
   @protected
   ButtonStyle themeDefaults(BuildContext context) {
     final ThemeData theme = Theme.of(context);
     final ColorScheme colorScheme = theme.colorScheme;
-    return theme.useMaterial3
-        ? _TextButtonDefaultsM3(context)
-        : styleFrom(
+    return styleFrom(
             foregroundColor: colorScheme.primary,
             disabledForegroundColor: colorScheme.onSurface.withOpacity(0.38),
             backgroundColor: Colors.transparent,

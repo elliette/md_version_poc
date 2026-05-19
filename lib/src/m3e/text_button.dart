@@ -67,6 +67,6 @@ class TextButton extends m3.TextButton {
         );
 
   @override
-  ButtonStyle themeDefaults(BuildContext context) =>
-      _TextButtonDefaultsM3E(context);
+  ButtonStyle themeDefaults(BuildContext context); 
 }
+
